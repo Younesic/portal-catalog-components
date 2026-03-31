@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: react-catalog-demo
+
+
+
+  links:
+    - title: GitOps Service
+      url: https://github.com/Younesic/platform-service-configs/tree/main/services/react-catalog-demo
+    - title: ArgoCD Dev
+      url: https://argocd.51-158-65-204.nip.io/applications/argocd/app-react-catalog-demo-dev
+
+  annotations:
+    platform.kratix.io/owner-group: group:default/team-cib
+    platform.kratix.io/visibility: restricted
+    platform.kratix.io/public: "false"
+    platform.kratix.io/allowed-groups: group:default/team-cib
+
+    dependencytrack/project-id: 5bc1db50-15cf-4015-a577-fefe62243de2
+
+
+    goharbor.io/repository-slug: cib/react-catalog-demo
+
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-cib
+
+
+
+
