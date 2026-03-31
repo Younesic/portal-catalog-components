@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nodejs-catalog-demo
+
+
+
+  links:
+    - title: GitOps Service
+      url: https://github.com/Younesic/platform-service-configs/tree/main/services/nodejs-catalog-demo
+    - title: ArgoCD Dev
+      url: https://argocd.51-158-65-204.nip.io/applications/argocd/app-nodejs-catalog-demo-dev
+
+  annotations:
+    platform.kratix.io/owner-group: group:default/team-cib
+    platform.kratix.io/visibility: restricted
+    platform.kratix.io/public: "false"
+    platform.kratix.io/allowed-groups: group:default/team-cib
+
+    dependencytrack/project-id: 9c3f53a0-ac74-4de6-91cc-c3ec2f43a600
+
+
+    goharbor.io/repository-slug: cib/nodejs-catalog-demo
+
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-cib
+
+
+
+
