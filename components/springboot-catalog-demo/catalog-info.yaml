@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: springboot-catalog-demo
+
+
+
+  links:
+    - title: GitOps Service
+      url: https://github.com/Younesic/platform-service-configs/tree/main/services/springboot-catalog-demo
+    - title: ArgoCD Dev
+      url: https://argocd.51-158-65-204.nip.io/applications/argocd/app-springboot-catalog-demo-dev
+
+  annotations:
+    platform.kratix.io/owner-group: group:default/team-cib
+    platform.kratix.io/visibility: restricted
+    platform.kratix.io/public: "false"
+    platform.kratix.io/allowed-groups: group:default/team-cib
+
+    dependencytrack/project-id: ea1262d9-da60-408e-ab2c-8693929c7221
+
+
+    goharbor.io/repository-slug: cib/springboot-catalog-demo
+
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-cib
+
+
+
+
