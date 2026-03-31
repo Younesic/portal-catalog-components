@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ci-catalog-components-smoke-20260331
+  title: CI Catalog Components Smoke 20260331
+  description: Smoke test component for dedicated CI catalog repository ingestion.
+  annotations:
+    backstage.io/managed-by-location: url:https://github.com/Younesic/portal-catalog-components/blob/main/components/ci-catalog-components-smoke-20260331/catalog-info.yaml
+    backstage.io/source-location: url:https://github.com/Younesic/portal-catalog-components/tree/main/components/ci-catalog-components-smoke-20260331
+spec:
+  type: service
+  lifecycle: experimental
+  owner: group:default/team-cib
+  system: platform
